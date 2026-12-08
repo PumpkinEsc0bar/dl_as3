@@ -1,0 +1,5 @@
+Architecture,Accuracy,Precision (macro),Recall (macro),F1-Score (macro),ROC-AUC (macro OVR),FE Time (s),FT Time (s),Total Train Time (s),Inference (ms/img),Throughput (img/s),Model Size (MB),Total Params,Trainable Params (FT)
+VGG16,0.9435,0.948,0.9435,0.9421,1.0,613.46,308.86,922.32,12.74,78.5,110.25,14716227,7080963
+ResNet50,0.9409,0.9498,0.9409,0.9404,0.9999,563.97,298.07,862.04,10.884,91.88,158.84,23593859,8937475
+MobileNetV2,0.9194,0.9342,0.9194,0.9179,0.9994,513.96,289.05,803.01,12.177,82.12,19.63,2261827,1365763
+EfficientNetB0,0.9167,0.9281,0.9167,0.9138,1.0,550.49,300.31,850.8,13.988,71.49,26.63,4053414,1354803
